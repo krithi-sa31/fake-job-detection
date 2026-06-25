@@ -1,5 +1,11 @@
 # Fake Job Posting Detection using Machine Learning
 
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+[Fake Job Detection App](https://fake-job-detection-zizt3t2f94zfwynxwxz6m7.streamlit.app/)
+
 ## 📌 Project Overview
 Online job portals often contain fraudulent job postings designed to scam applicants.  
 This project builds a Machine Learning model to automatically detect whether a job posting is real or fake.
